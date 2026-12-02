@@ -1,6 +1,20 @@
 /* Tema Modo Oscuro Cyber-Gamer */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: /* Fuente general para todo el cuerpo del documento */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Fuente específica para dar jerarquía a los títulos */
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #0284c7;
+}
     background-color: #613958;
     color: #f8fafc;
     max-width: 650px;
